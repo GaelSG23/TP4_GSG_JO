@@ -32,6 +32,7 @@ android {
 }
 
 dependencies {
+    implementation("com.j256.ormlite:ormlite-android:6.1")
     implementation(libs.activity.ktx)
     implementation(libs.appcompat)
     implementation(libs.constraintlayout)
