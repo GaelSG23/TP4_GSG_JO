@@ -46,5 +46,47 @@ public class DatabaseManager extends OrmLiteSqliteOpenHelper {
         }
     }
 
-    //Ajouter les methodes necessaire pour gerer la bd
+    public Client findClientByEmailAndPassword( String email, String motDePasse ) {
+        try {
+            Dao<Client, Integer> dao = getDao( Client.class );
+            Client user = dao.queryBuilder()
+                    .where()
+                    .eq( "courriel", email )
+                    .and()
+                    .eq( "mdp", motDePasse )
+                    .queryForFirst();
+            Log.i( "DATABASE", "Recherche user par email/password" );
+            return user; // null if not found
+        } catch( Exception exception ) {
+            Log.e( "DATABASE", "Impossible de trouver le client dans la base de données", exception );
+            return null;
+        }
+    }
+    public boolean emailExists(String email) {
+        try {
+            Dao<Client, Integer> dao = getDao(Client.class);
+            return dao.queryBuilder().where().eq("email", email).countOf() > 0;
+        } catch (Exception exception) {
+            Log.e("DATABASE", "Erreur vérification email", exception);
+            return false;
+        }
+    }
+
+    public boolean insertUser(Client user) {
+        try {
+            Dao<Client, Integer> dao = getDao(Client.class);
+            dao.create(user);
+            Log.i("DATABASE", "Insertion User");
+            return true;
+        } catch (Exception exception) {
+            Log.e("DATABASE", "Impossible d'insérer le user dans la base de données", exception);
+            return false;
+        }
+    }
 }
+
+
+
+
+
+

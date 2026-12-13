@@ -10,8 +10,6 @@ import androidx.appcompat.app.AppCompatActivity;
 import androidx.appcompat.widget.Toolbar;
 import androidx.core.view.GravityCompat;
 import androidx.drawerlayout.widget.DrawerLayout;
-
-import com.example.tp4_gsg_jo.Database.Entities.Pizza;
 import com.google.android.material.navigation.NavigationView;
 
 public abstract class BaseActivity extends AppCompatActivity {
@@ -57,7 +55,7 @@ public abstract class BaseActivity extends AppCompatActivity {
         if (itemId == getNavItemId()) return; // already here
 
         Class<?> target = null;
-        if (itemId == R.id.nav_accueil)        target = Accueil.class;
+        if (itemId == R.id.nav_accueil) target = Accueil.class;
         else if (itemId == R.id.nav_mes_commandes) target = Commandes.class;
         else if (itemId == R.id.nav_pizzas)  target = Pizzas.class;
         else if (itemId == R.id.nav_mes_points)  target = Points.class;

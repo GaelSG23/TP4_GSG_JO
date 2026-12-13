@@ -19,4 +19,23 @@ public class Client {
     private String tel;
     @DatabaseField
     private float points;
+
+    public Client(String nom, String courriel, String mdp, String address, String tel, float points) {
+        this.nom = nom;
+        this.courriel = courriel;
+        this.mdp = mdp;
+        this.address = address;
+        this.tel = tel;
+        this.points = points;
+    }
+
+    public Client() {}
+
+    public int getIdClient() {
+        return idClient;
+    }
+
+    public void setIdClient(int idClient) {
+        this.idClient = idClient;
+    }
 }
