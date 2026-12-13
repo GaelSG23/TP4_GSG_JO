@@ -24,6 +24,8 @@ public class NewAccount extends BaseActivity {
         //Initialisation de la base de donnée
         databaseManager = new DatabaseManager( this );
 
+        setTitle("Instription");
+
         etNom = findViewById(R.id.etNom);
         etCourriel = findViewById(R.id.etCourriel);
         etMotDePasse = findViewById(R.id.etMotDePasse);

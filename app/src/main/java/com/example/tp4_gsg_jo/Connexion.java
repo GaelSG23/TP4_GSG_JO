@@ -19,9 +19,11 @@ public class Connexion extends BaseActivity {
     protected void onCreate(Bundle savedInstanceState) {
         super.onCreate(savedInstanceState);
         setContentView(R.layout.activity_connexion);
+
         //Initialisation de la base de donnée
         databaseManager = new DatabaseManager( this );
         databaseManager.getWritableDatabase();
+        setTitle("Connexion");
 
         EditText etEmail = findViewById(R.id.Email);
         EditText etPassword = findViewById(R.id.Password);
@@ -51,8 +53,11 @@ public class Connexion extends BaseActivity {
                 Toast.makeText(this, "Impossible de trouver l'utilisateur.", Toast.LENGTH_SHORT).show();
                 return;
             }
-            Intent intent = new Intent(Connexion.this, Accueil.class);
-            intent.putExtra("USER_ID", client.getIdClient());
+            // after checking the username/password in your database
+            Session.connecter(this, client.getIdClient());
+            Intent intent = new Intent(this, Accueil.class);
+            startActivity(intent);
+            finish(); // so Back doesn't return to the login page
             startActivity(intent);
             finish();
         });

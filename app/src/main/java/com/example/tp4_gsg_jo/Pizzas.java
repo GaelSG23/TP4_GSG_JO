@@ -1,5 +1,6 @@
 package com.example.tp4_gsg_jo;
 
+import android.content.Intent;
 import android.os.Bundle;
 import androidx.appcompat.app.AppCompatActivity;
 
@@ -10,6 +11,12 @@ public class Pizzas extends BaseActivity {
         super.onCreate(savedInstanceState);
         setContentView(R.layout.activity_pizzas);
         setTitle("Pizzas");
+
+        if (!Session.estConnecte(this)) {
+            startActivity(new Intent(this, Accueil.class));
+            finish();
+            return;
+        }
     }
     @Override
     protected int getNavItemId() {

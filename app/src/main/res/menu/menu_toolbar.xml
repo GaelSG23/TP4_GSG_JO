@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="utf-8"?>
 <menu xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:app="http://schemas.android.com/apk/res-auto">
-    <item android:id="@+id/action_open_drawer"
-        android:title="Menu"
-        android:icon="@drawable/ic_hamburger"
+    <item android:id="@+id/action_account"
+        android:title="Compte"
+        android:icon="@drawable/profil"
         app:showAsAction="always" />
 </menu>

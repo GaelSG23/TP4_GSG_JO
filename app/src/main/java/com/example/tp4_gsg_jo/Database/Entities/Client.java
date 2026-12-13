@@ -35,6 +35,7 @@ public class Client {
         return idClient;
     }
 
+
     public void setIdClient(int idClient) {
         this.idClient = idClient;
     }
