@@ -65,7 +65,7 @@ public class DatabaseManager extends OrmLiteSqliteOpenHelper {
     public boolean emailExists(String email) {
         try {
             Dao<Client, Integer> dao = getDao(Client.class);
-            return dao.queryBuilder().where().eq("email", email).countOf() > 0;
+            return dao.queryBuilder().where().eq("courriel", email).countOf() > 0;
         } catch (Exception exception) {
             Log.e("DATABASE", "Erreur vérification email", exception);
             return false;
