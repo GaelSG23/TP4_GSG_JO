@@ -28,7 +28,7 @@
                 android:adjustViewBounds="true"
                 android:scaleType="fitCenter"
                 android:src="@drawable/burger"
-                android:contentDescription="Logo" />
+                android:contentDescription="@string/logo" />
 
         </androidx.appcompat.widget.Toolbar>
 

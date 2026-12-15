@@ -2,7 +2,7 @@
 <menu xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:app="http://schemas.android.com/apk/res-auto">
     <item android:id="@+id/action_account"
-        android:title="Compte"
+        android:title="@string/compte"
         android:icon="@drawable/profil"
         app:showAsAction="always" />
 </menu>

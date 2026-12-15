@@ -7,6 +7,7 @@ import android.view.Menu;
 import android.view.MenuItem;
 
 import androidx.activity.OnBackPressedCallback;
+import androidx.annotation.Nullable;
 import androidx.appcompat.app.AppCompatActivity;
 import androidx.appcompat.widget.Toolbar;
 import androidx.core.view.GravityCompat;
@@ -125,6 +126,22 @@ public abstract class BaseActivity extends AppCompatActivity {
             return;
         }
 
+        Fragment fragment = getFragment(itemId);
+
+        if (fragment != null) {
+
+            currentNavItemId = itemId;
+
+            loadFragment(fragment);
+
+            navView.setCheckedItem(itemId);
+        }
+
+        drawerLayout.closeDrawers();
+    }
+
+    @Nullable
+    private static Fragment getFragment(int itemId) {
         Fragment fragment = null;
 
         if (itemId == R.id.nav_accueil) {
@@ -142,17 +159,7 @@ public abstract class BaseActivity extends AppCompatActivity {
         } else if (itemId == R.id.nav_mes_points) {
             fragment = new FragmentPoints();
         }
-
-        if (fragment != null) {
-
-            currentNavItemId = itemId;
-
-            loadFragment(fragment);
-
-            navView.setCheckedItem(itemId);
-        }
-
-        drawerLayout.closeDrawers();
+        return fragment;
     }
 
     // Replace the current Fragment inside content_frame.
@@ -192,7 +199,7 @@ public abstract class BaseActivity extends AppCompatActivity {
     }
 
     // Show or hide menu items depending on authentication.
-    private void mettreAJourMenu() {
+    void mettreAJourMenu() {
 
         if (navView == null) {
             return;
@@ -227,7 +234,7 @@ public abstract class BaseActivity extends AppCompatActivity {
         }
     }
 
-    // Preserve the selected menu item during Activity recreation.
+    //Preserve the selected menu item during Activity recreation.
     @Override
     protected void onSaveInstanceState(Bundle outState) {
 

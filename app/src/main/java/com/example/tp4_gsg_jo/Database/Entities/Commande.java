@@ -8,14 +8,34 @@ import java.util.Date;
 @DatabaseTable( tableName = "T_Commande" )
 
 public class Commande {
-    @DatabaseField( columnName = "idClient", generatedId = true )
-    private int idClient;
+    @DatabaseField(columnName = "idCommande", generatedId = true)
+    private int idCommande;
+
     @DatabaseField
-    private String sorte;
+    private int idClient;
+
     @DatabaseField
     private String nomClient;
+
+    // Summary of the products and quantities included in this order.
     @DatabaseField
-    private String montant;
+    private String contenu;
+
+    @DatabaseField
+    private float montant;
+
     @DatabaseField
     private Date date;
+
+    public Commande() {
+    }
+    public Commande(int idClient, String nomClient, String contenu,
+                    float montant, Date date) {
+        this.idClient = idClient;
+        this.nomClient = nomClient;
+        this.contenu = contenu;
+        this.montant = montant;
+        this.date = date;
+    }
+
 }

@@ -1,10 +1,42 @@
 <?xml version="1.0" encoding="utf-8"?>
-<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
-    xmlns:app="http://schemas.android.com/apk/res-auto"
-    xmlns:tools="http://schemas.android.com/tools"
-    android:id="@+id/main"
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
-    tools:context=".FragmentPoints">
+    android:fillViewport="true">
 
-</androidx.constraintlayout.widget.ConstraintLayout>
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center_horizontal"
+        android:orientation="vertical"
+        android:padding="24dp">
+
+        <TextView
+            style="@style/SectionTitle"
+            android:gravity="center"
+            android:text="@string/points_title" />
+
+        <TextView
+            android:id="@+id/tvPoints"
+            style="@style/HighlightedValue"
+            android:layout_marginTop="28dp"
+            android:text="@string/_0_points"
+            android:textSize="30sp" />
+
+        <TextView
+            android:id="@+id/tvEquivalentPoints"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="14dp"
+            android:gravity="center"
+            android:text="@string/valeur_quivalente_0_00"
+            android:textSize="18sp" />
+
+        <TextView
+            style="@style/BodyLabel"
+            android:layout_marginTop="32dp"
+            android:gravity="center"
+            android:text="@string/points_rule" />
+
+    </LinearLayout>
+</ScrollView>

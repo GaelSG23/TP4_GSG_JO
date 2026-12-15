@@ -15,7 +15,7 @@
             android:layout_width="220dp"
             android:layout_height="90dp"
             android:scaleType="fitCenter"
-            android:contentDescription="Logo du restaurant"
+            android:contentDescription="@string/logo_du_restaurant"
             android:src="@drawable/burger"/>
 
         <TextView
@@ -23,19 +23,19 @@
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
             android:layout_marginTop="16dp"
-            android:text="Burger King" />
+            android:text="@string/burger_king" />
 
         <TextView
             android:id="@+id/Adresse"
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
-            android:text="3220 Saint-Martin, Laval, QC H7T 1A1" />
+            android:text="@string/_3220_saint_martin_laval_qc_h7t_1a1" />
 
         <TextView
             android:id="@+id/Telephone"
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
-            android:text="+1 450 688 7000" />
+            android:text="@string/_1_450_688_7000" />
 
         <LinearLayout
             android:layout_width="match_parent"
@@ -43,6 +43,7 @@
             android:layout_marginTop="24dp"
             android:orientation="horizontal">
 
+            <!-- Burger 1 -->
             <LinearLayout
                 android:layout_width="0dp"
                 android:layout_height="wrap_content"
@@ -55,18 +56,18 @@
                     android:layout_width="120dp"
                     android:layout_height="120dp"
                     android:scaleType="centerCrop"
-                    android:contentDescription="burger"
+                    android:contentDescription="@string/burger"
                     android:src="@drawable/burger1"/>
 
                 <TextView
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
                     android:layout_marginTop="4dp"
-                    android:text="Mega Burger"
+                    android:text="@string/mega_burger"
                     android:textSize="12sp" />
             </LinearLayout>
 
-            <!-- Pizza 2 -->
+            <!-- Burger 2 -->
             <LinearLayout
                 android:layout_width="0dp"
                 android:layout_height="wrap_content"
@@ -79,14 +80,14 @@
                     android:layout_width="120dp"
                     android:layout_height="120dp"
                     android:scaleType="centerCrop"
-                    android:contentDescription="burger"
+                    android:contentDescription="@string/burger"
                     android:src="@drawable/burger2"/>
 
                 <TextView
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
                     android:layout_marginTop="4dp"
-                    android:text="Giga Burger"
+                    android:text="@string/giga_burger"
                     android:textSize="12sp" />
             </LinearLayout>
         </LinearLayout>
@@ -104,7 +105,7 @@
                 android:layout_height="wrap_content"
                 android:layout_weight="1"
                 android:layout_marginEnd="8dp"
-                android:text="CONNEXION" />
+                android:text="@string/connexion" />
 
             <Button
                 android:id="@+id/btnInscription"
@@ -112,7 +113,7 @@
                 android:layout_height="wrap_content"
                 android:layout_weight="1"
                 android:layout_marginStart="8dp"
-                android:text="INSCRIPTION" />
+                android:text="@string/inscription" />
         </LinearLayout>
     </LinearLayout>
 </ScrollView>

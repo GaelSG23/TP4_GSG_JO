@@ -12,11 +12,26 @@ public class Pizza {
     @DatabaseField
     private float prix;
 
-    public Pizza(int idPizza, String sorte, String type, float prix) {
+    public Pizza() {}
+
+    public Pizza(String sorte, String type, float prix) {
         this.sorte = sorte;
         this.type = type;
         this.prix = prix;
+
     }
-    public Pizza() {}
+
+    public String getSorte() {
+        return sorte;
+    }
+
+    public String getType() {
+        return type;
+    }
+
+    public float getPrix() {
+        return prix;
+    }
 
 }
+

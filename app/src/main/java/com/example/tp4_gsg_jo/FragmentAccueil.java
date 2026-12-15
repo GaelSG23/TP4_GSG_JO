@@ -40,7 +40,7 @@ public class FragmentAccueil extends Fragment {
         // Set the Toolbar title.
         requireActivity().setTitle("Accueil");
 
-        // Find the buttons inside the Fragment's View.
+        // Find the buttons inside Fragment View
         Button btnConnexion = view.findViewById(
                 R.id.btnConnexion
         );
@@ -49,7 +49,7 @@ public class FragmentAccueil extends Fragment {
                 R.id.btnInscription
         );
 
-        // Navigate to the login Activity.
+        //Navigate to the login Activity
         btnConnexion.setOnClickListener(v -> {
 
             Intent intentConnexion = new Intent(
@@ -60,7 +60,7 @@ public class FragmentAccueil extends Fragment {
             startActivity(intentConnexion);
         });
 
-        // Navigate to the registration Activity.
+        //Navigate to the registration Activity
         btnInscription.setOnClickListener(v -> {
 
             Intent intentInscription = new Intent(

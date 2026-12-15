@@ -22,7 +22,6 @@ public class Connexion extends AppCompatActivity {
 
         // Initialisation de la base de données.
         databaseManager = new DatabaseManager(this);
-        databaseManager.getWritableDatabase();
 
         setTitle("Connexion");
 

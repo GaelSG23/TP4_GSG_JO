@@ -1,11 +1,11 @@
 <?xml version="1.0" encoding="utf-8"?>
 <menu xmlns:android="http://schemas.android.com/apk/res/android">
     <group android:checkableBehavior="single">
-        <item android:id="@+id/nav_accueil"   android:title="Accueil" />
-        <item android:id="@+id/nav_pizzas" android:title="Pizzas" />
-        <item android:id="@+id/nav_mes_commandes"  android:title="Mes Commandes" />
-        <item android:id="@+id/nav_mes_points"  android:title="Mes Points" />
-        <item android:id="@+id/nav_profil"  android:title="Profil" />
+        <item android:id="@+id/nav_accueil"   android:title="@string/accueil" />
+        <item android:id="@+id/nav_pizzas" android:title="@string/pizzas" />
+        <item android:id="@+id/nav_mes_commandes"  android:title="@string/mes_commandes" />
+        <item android:id="@+id/nav_mes_points"  android:title="@string/mes_points" />
+        <item android:id="@+id/nav_profil"  android:title="@string/profil" />
 
     </group>
 </menu>

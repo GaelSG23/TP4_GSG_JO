@@ -1,0 +1,38 @@
+<resources>
+    <!-- Section titres -->
+    <style name="SectionTitle">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:textSize">22sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textColor">#242424</item>
+        <item name="android:layout_marginBottom">12dp</item>
+    </style>
+
+    <!-- Les labels -->
+    <style name="BodyLabel">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:textSize">14sp</item>
+        <item name="android:textColor">#666666</item>
+        <item name="android:layout_marginBottom">12dp</item>
+    </style>
+
+    <!-- Prix e valeurs importants -->
+    <style name="HighlightedValue">
+        <item name="android:layout_width">wrap_content</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:textSize">18sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textColor">#3F51B5</item>
+    </style>
+
+    <!-- labels du profil -->
+    <style name="FormLabel">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:textSize">13sp</item>
+        <item name="android:textColor">#666666</item>
+        <item name="android:layout_marginTop">10dp</item>
+    </style>
+</resources>

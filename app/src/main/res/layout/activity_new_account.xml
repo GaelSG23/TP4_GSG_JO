@@ -18,35 +18,35 @@
         android:gravity="center"
         android:layout_marginBottom="16dp" />
 
-    <TextView android:text="Nom" style="@style/Label" />
+    <TextView android:text="@string/nom" style="@style/FormLabel" />
     <EditText
         android:id="@+id/etNom"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
         android:inputType="textPersonName" />
 
-    <TextView android:text="Courriel" style="@style/Label" />
+    <TextView android:text="Courriel" style="@style/FormLabel" />
     <EditText
         android:id="@+id/etCourriel"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
         android:inputType="textEmailAddress" />
 
-    <TextView android:text="Mot de passe" style="@style/Label" />
+    <TextView android:text="Mot de passe" style="@style/FormLabel" />
     <EditText
         android:id="@+id/etMotDePasse"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
         android:inputType="textPassword" />
 
-    <TextView android:text="Address" style="@style/Label" />
+    <TextView android:text="Address" style="@style/FormLabel" />
     <EditText
         android:id="@+id/etAddress"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
         android:inputType="text" />
 
-    <TextView android:text="Telephone" style="@style/Label" />
+    <TextView android:text="Telephone" style="@style/FormLabel" />
     <EditText
         android:id="@+id/etTelephone"
         android:layout_width="match_parent"

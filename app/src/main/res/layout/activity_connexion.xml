@@ -14,27 +14,27 @@
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
             android:layout_marginTop="16dp"
-            android:text="Authentification" />
+            android:text="@string/authentification" />
 
         <EditText
             android:layout_width="300dp"
             android:layout_height="wrap_content"
             android:inputType="textEmailAddress"
             android:id="@+id/Email"
-            android:hint="Courriel"
+            android:hint="@string/courriel"
             android:layout_marginTop="10dp"/>
 
         <EditText
             android:layout_width="300dp"
             android:layout_height="wrap_content"
-            android:inputType="text"
+            android:inputType="textPassword"
             android:id="@+id/Password"
-            android:hint="Mot de Passe"
+            android:hint="@string/mot_de_passe"
             android:layout_marginTop="10dp"/>
 
         <Button
             android:id="@+id/connect"
-            android:text="CONNEXION"
+            android:text="@string/connexion"
             android:layout_width="300dp"
             android:layout_height="wrap_content"
             android:layout_marginTop="10dp" />
@@ -43,15 +43,15 @@
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
             android:layout_marginTop="16dp"
-            android:text="Nouvel Utilisateur?" />
+            android:text="@string/nouvel_utilisateur" />
 
         <Button
             android:id="@+id/new_account"
             android:layout_width="wrap_content"
-            android:layout_height="wrap_content"
+            android:layout_height="0dp"
             android:layout_weight="1"
             android:layout_marginStart="8dp"
-            android:text="INSCRIPTION" />
+            android:text="@string/inscription" />
 
     </LinearLayout>
 
